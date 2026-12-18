@@ -1,16 +1,31 @@
-## Hi there 👋
+# Faizan Ahmad
 
-<!--
-**faizanahmad-Designer/faizanahmad-Designer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Website designer & developer in Lahore, Pakistan.** I design and build fast, mobile-friendly business websites with WordPress, Elementor and hand-written HTML/CSS/JS, with the on-page SEO Google needs. I work with clients worldwide.
 
-Here are some ideas to get you started:
+**Portfolio:** [faizan-ahmad.pages.dev](https://faizan-ahmad.pages.dev/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- Business websites and landing pages
+- WordPress & Elementor websites (including custom Elementor widgets)
+- Online stores with WooCommerce and Shopify
+- On-page SEO, structured data and Google Search Console setup
+- Website redesigns and AI / workflow automation for websites
+
+## Recent work
+
+- **Al Raha Doors** (Sharjah, UAE): WordPress + Elementor website with a page per service, click-to-call and WhatsApp, and structured data on 15 key pages. [Case study](https://faizan-ahmad.pages.dev/work/al-raha-doors/)
+- **Bab Al Rabi Doors** (Dubai, UAE): bold, dark WordPress design built for WhatsApp enquiries and quote requests. [Case study](https://faizan-ahmad.pages.dev/work/bab-al-rabi-doors/)
+
+This account also holds the source of my portfolio site: [portfolio](https://github.com/faizanahmad-Designer/portfolio).
+
+## Services by location
+
+- [Website designer in Lahore](https://faizan-ahmad.pages.dev/web-designer-lahore/)
+- [Website designer in Pakistan](https://faizan-ahmad.pages.dev/website-designer-pakistan/)
+
+## Contact
+
+- Email: Faixan4488@gmail.com
+- WhatsApp: +92 328 2666698
+- [LinkedIn](https://www.linkedin.com/in/faizan-ahmad-webdesigner) · [Fiverr](https://www.fiverr.com/faizan_ahmad297) · [Behance](https://www.behance.net/faizanahmad223) · [Dribbble](https://dribbble.com/faixan4488)
