@@ -23,6 +23,14 @@ This account also holds the source of my portfolio site: [portfolio](https://git
 
 - [Website designer in Lahore](https://faizan-ahmad.pages.dev/web-designer-lahore/)
 - [Website designer in Pakistan](https://faizan-ahmad.pages.dev/website-designer-pakistan/)
+- [WordPress developer in Lahore](https://faizan-ahmad.pages.dev/wordpress-developer-lahore/)
+- [Website design cost in Pakistan](https://faizan-ahmad.pages.dev/website-design-cost-pakistan/)
+
+## Articles
+
+- [What a WordPress website costs every year in Pakistan](https://faizan-ahmad.pages.dev/blog/wordpress-website-yearly-cost-pakistan/)
+- [7 questions to ask a freelance website designer](https://faizan-ahmad.pages.dev/blog/questions-to-ask-a-freelance-website-designer/)
+- [Website lessons from two door repair companies in the UAE](https://faizan-ahmad.pages.dev/blog/website-lessons-door-repair-companies-uae/)
 
 ## Contact
 
