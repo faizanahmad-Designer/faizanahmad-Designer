@@ -1,6 +1,8 @@
 # Faizan Ahmad
 
-**Website designer & developer in Lahore, Pakistan.** I design and build fast, mobile-friendly business websites with WordPress, Elementor and hand-written HTML/CSS/JS, with the on-page SEO Google needs. I work with clients worldwide.
+<img src="https://faizan-ahmad.pages.dev/assets/faizan-ahmad-website-designer-developer.jpg" alt="Faizan Ahmad, website designer and developer in Lahore, Pakistan" width="180" align="right">
+
+**Website designer & developer in Lahore, Pakistan.** I design and build fast, mobile-friendly business websites with WordPress, Elementor and hand-written HTML/CSS/JS, with the on-page SEO Google needs. I started freelancing in October 2026 and work with clients worldwide.
 
 **Portfolio:** [faizan-ahmad.pages.dev](https://faizan-ahmad.pages.dev/)
 
@@ -24,10 +26,12 @@ This account also holds the source of my portfolio site: [portfolio](https://git
 - [Website designer in Lahore](https://faizan-ahmad.pages.dev/web-designer-lahore/)
 - [Website designer in Pakistan](https://faizan-ahmad.pages.dev/website-designer-pakistan/)
 - [WordPress developer in Lahore](https://faizan-ahmad.pages.dev/wordpress-developer-lahore/)
+- [Shopify store designer in Pakistan](https://faizan-ahmad.pages.dev/shopify-store-designer-pakistan/)
 - [Website design cost in Pakistan](https://faizan-ahmad.pages.dev/website-design-cost-pakistan/)
 
 ## Articles
 
+- [Website banwane ka kharcha Pakistan mein](https://faizan-ahmad.pages.dev/blog/website-banwane-ka-kharcha-pakistan/) (Roman Urdu)
 - [What a WordPress website costs every year in Pakistan](https://faizan-ahmad.pages.dev/blog/wordpress-website-yearly-cost-pakistan/)
 - [7 questions to ask a freelance website designer](https://faizan-ahmad.pages.dev/blog/questions-to-ask-a-freelance-website-designer/)
 - [Website lessons from two door repair companies in the UAE](https://faizan-ahmad.pages.dev/blog/website-lessons-door-repair-companies-uae/)
@@ -36,4 +40,4 @@ This account also holds the source of my portfolio site: [portfolio](https://git
 
 - Email: Faixan4488@gmail.com
 - WhatsApp: +92 328 2666698
-- [LinkedIn](https://www.linkedin.com/in/faizan-ahmad-webdesigner) · [Fiverr](https://www.fiverr.com/faizan_ahmad297) · [Behance](https://www.behance.net/faizanahmad223) · [Dribbble](https://dribbble.com/faixan4488)
+- [LinkedIn](https://www.linkedin.com/in/faizan-ahmad-webdesigner) · [Fiverr](https://www.fiverr.com/faizan_ahmad297) · [Behance](https://www.behance.net/faizanahmad223) · [Dribbble](https://dribbble.com/faixan4488) · [Dev.to](https://dev.to/faizanahmadweb) · [TechBehemoths](https://techbehemoths.com/company/faizan-ahmad)
