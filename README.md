@@ -4,6 +4,8 @@
 
 **Website designer & developer in Lahore, Pakistan.** I design and build fast, mobile-friendly business websites with WordPress, Elementor and hand-written HTML/CSS/JS, with the on-page SEO Google needs. I started freelancing in October 2026 and work with clients worldwide.
 
+I built the [Al Raha Doors](https://faizan-ahmad.pages.dev/work/al-raha-doors/) and [Bab Al Rabi Doors](https://faizan-ahmad.pages.dev/work/bab-al-rabi-doors/) websites. You can also find me on LinkedIn ([faizan-ahmad-webdesigner](https://www.linkedin.com/in/faizan-ahmad-webdesigner)), GitHub (faizanahmad-Designer) and Dev.to ([faizanahmadweb](https://dev.to/faizanahmadweb)).
+
 **Portfolio:** [faizan-ahmad.pages.dev](https://faizan-ahmad.pages.dev/)
 
 ## What I build
